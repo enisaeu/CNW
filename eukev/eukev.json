@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-116779",
+    "euvdID": "EUVD-2026-117752",
+    "vendorProject": "SignalWire",
+    "product": "FreesSWITCH",
+    "dateReported": "2026/11/30",
+    "patchedSince": "2026/08/28",
+    "originSource": "CSIRT-IE",
+    "shortDescription": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-77","CWE-78","CWE-749"],
+    "notes": "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p"
+  },
+  {
     "cveID": "CVE-2021-41773",
     "euvdID": "EUVD-2021-28781",
     "vendorProject": "Apache Software Foundation",
