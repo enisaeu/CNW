@@ -45,7 +45,7 @@
       },
       "originSource": {
         "type": "string",
-        "description": "Name of specific CNW member initially monitoring the vulnerability exploitation; CNW if monitored by multiple CNW members / in case of undisclosed reporting; EUI for EU institutions; CRA for mandatory reporting according to Cyber Resilience Act; ENISA for ENISA CTI."
+        "description": "CNW [Name of specific team] if vulnerability exploitation is reported by one or multiple CNW members; CTI [Name of the specific team]; vnd/maint if active exploitation is reported directly by the vendor or maintainer"
       },
       "shortDescription": {
         "type": "string",
