@@ -1,5 +1,18 @@
 [
     {
+    "cveID": "CVE-2000-10018",
+    "euvdID": "EUVD-2000-10018",
+    "vendorProject": "Cisco",
+    "product": "Blabla",
+    "dateReported": "2026/11/23",
+    "patchedSince": "2022/05/27",
+    "originCNW": ["CSIRT-HR"],
+    "shortDescription": "Descritption in short",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-010"],
+    "notes": "just testing"
+    },
+    {
     "cveID": "CVE-2000-10017",
     "euvdID": "EUVD-2000-10017",
     "vendorProject": "Cisco",
