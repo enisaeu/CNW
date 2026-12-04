@@ -1,7 +1,7 @@
 [
     {
-    "cveID": "CVE-2000-10015",
-    "euvdID": "EUVD-2000-10015",
+    "cveID": "CVE-2000-10016",
+    "euvdID": "EUVD-2000-10016",
     "vendorProject": "Cisco",
     "product": "Blabla",
     "dateReported": "2026/11/23",
@@ -13,8 +13,8 @@
     "notes": "just testing"
     },
     {
-    "cveID": "CVE-2000-10014",
-    "euvdID": "EUVD-2000-10014",
+    "cveID": "CVE-2000-10015",
+    "euvdID": "EUVD-2000-10015",
     "vendorProject": "Cisco",
     "product": "Blabla",
     "dateReported": "2026/11/23",
