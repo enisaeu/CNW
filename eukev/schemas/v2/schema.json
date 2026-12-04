@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/enisaeu/CNW/tree/main/eukev/schemas/v2",
+  "title": "EUVD KEV schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "cveID": {
+        "type": "string",
+        "description": "CVE ID of the vulnerability.",
+        "pattern": "^CVE-20\\\\d{2}-\\\\d{4,}$"
+      },
+      "euvdID": {
+        "type": "string",
+        "description": "EUVD ID of the vulnerability.",
+        "pattern": "^EUVD-20\\\\d{2}-\\\\d{4,}$"
+      },
+      "vendorProject": {
+        "type": "string",
+        "description": "Vendor or project name for the vulnerability."
+      },
+      "product": {
+        "type": "string",
+        "description": "The vulnerable product."
+      },
+      "vulnerabilityName": {
+        "type": "string",
+        "description": "Name of the vulnerability."
+      },
+      "dateReported": {
+        "type": "string",
+        "description": "Date the vulnerability exploitation was initially reported.",
+        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+      },
+      "dateAdded": {
+        "type": "string",
+        "description": "Date the vulnerability was added to the catalog.",
+        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+      },
+      "patchedSince": {
+        "type": "string",
+        "description": "Date the vulnerability was patched.",
+        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+      },
+      "originCNW": {
+        "type": "array",
+        "description": "CNW team names if vulnerability exploitation is reported by one or multiple CNW members",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9-'\\.,_!]+$"
+        }
+      },
+      "originCTI": {
+        "type": "array",
+        "description": "CTI team names if vulnerability exploitation is reported by one or multiple CTI members",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9-'\\.,_!]+$"
+        }
+      },
+      "originSupplier": {
+        "type": "boolean",
+        "description": "True if active exploitation is reported directly by the vendor or maintainer"
+      },
+      "shortDescription": {
+        "type": "string",
+        "description": "Short description of the vulnerability."
+      },
+      "exploitationType": {
+        "type": "array",
+        "description": "Ransomware if known to have been used by a ransomware group; APT if known to have been used by an unspecific state-nexus groups; unknown if the reporting party lacks confirmation that the vulnerability has been utilized by a specific entity.",
+        "items": {
+          "type": "string",
+          "enum": [
+            "ransomware",
+            "APT",
+            "cybercrime",
+            "unknown"
+          ]
+        }
+      },
+      "threatActorsExploiting": {
+        "type": "array",
+        "description": "Threat Actors known for exploiting the vulnerability.",
+        "items": {
+          "type": "string"
+        }
+      },
+      "cwes": {
+        "type": "array",
+        "description": "Common Weakness Enumeration (CWE) codes associated with this vulnerability.",
+        "items": {
+          "type": "string",
+          "pattern": "^CWE-\\\\d{2,}$"
+        }
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional notes related to the vulnerability listing."
+      }
+    },
+    "required": [
+      "cveID",
+      "euvdID",
+      "vendorProject",
+      "product",
+      "dateReported",
+      "shortDescription",
+      "exploitationType"
+    ],
+    "additionalProperties": false,
+    "if": {
+      "required": ["originCNW"]
+    },
+    "then": {},
+    "else": {
+      "if": {
+        "required": ["originCTI"]
+      },
+      "then": {},
+      "else": {
+        "required": ["originSupplier"]
+      }
+    }
+  }
+}
