@@ -1,5 +1,18 @@
 [
     {
+    "cveID": "CVE-2000-10012",
+    "euvdID": "EUVD-2000-10012",
+    "vendorProject": "Cisco",
+    "product": "Blabla",
+    "dateReported": "2026/11/23",
+    "patchedSince": "2022/05/27",
+    "originCNW": ["CSIRT-GR"],
+    "shortDescription": "Exploitation monitored as part of campaigns utilizing redteam AI frameworks.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-010"],
+    "notes": "just testing"
+    },
+    {
     "cveID": "CVE-2000-10011",
     "euvdID": "EUVD-2000-10011",
     "vendorProject": "Cisco",
@@ -12,7 +25,6 @@
     "cwes": ["CWE-010"],
     "notes": "just testing"
     },
-
     {
     "cveID": "CVE-2000-10010",
     "euvdID": "EUVD-2000-10010",
