@@ -9,12 +9,12 @@
       "cveID": {
         "type": "string",
         "description": "CVE ID of the vulnerability.",
-        "pattern": "^CVE-20\\\\d{2}-\\\\d{4,}$"
+        "pattern": "^CVE-20\\d{2}-\\d{4,}$"
       },
       "euvdID": {
         "type": "string",
         "description": "EUVD ID of the vulnerability.",
-        "pattern": "^EUVD-20\\\\d{2}-\\\\d{4,}$"
+        "pattern": "^EUVD-20\\d{2}-\\d{4,}$"
       },
       "vendorProject": {
         "type": "string",
@@ -31,17 +31,17 @@
       "dateReported": {
         "type": "string",
         "description": "Date the vulnerability exploitation was initially reported.",
-        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+        "pattern": "^20\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
       },
       "dateAdded": {
         "type": "string",
         "description": "Date the vulnerability was added to the catalog.",
-        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+        "pattern": "^20\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
       },
       "patchedSince": {
         "type": "string",
         "description": "Date the vulnerability was patched.",
-        "pattern": "^20\\\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
+        "pattern": "^20\\d{2}/([0][1-9]|[1][0-2])/([0][1-9]|[1-2][0-9]|[3][0-1])$"
       },
       "originCNW": {
         "type": "array",
@@ -92,7 +92,7 @@
         "description": "Common Weakness Enumeration (CWE) codes associated with this vulnerability.",
         "items": {
           "type": "string",
-          "pattern": "^CWE-\\\\d{2,}$"
+          "pattern": "^CWE-\\d{2,}$"
         }
       },
       "notes": {
