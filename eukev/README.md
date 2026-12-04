@@ -12,14 +12,18 @@ It assembles a *validated listing of vulnerabilities knowingly exploited during 
 | vendorProject           | required | Vendor or project name for the vulnerability |
 | product                 | required | The vulnerable product |
 | vulnerabilityName       | optional | Name of the vulnerability |
-| dateReported            | required | Date the vulnerability exploitation was reported in the format YYYY-MM-DD |
-| patchedSince            | optional | Date the vulnerability was patched in the format YYYY-MM-DD |
-| originSource            | required | Name of specific CNW member initially monitoring the vulnerability exploitation; 'CNW' if monitored by multiple CNW members / in case of undisclosed reporting; 'CRA' for mandatory reporting according to Cyber Resilience Act; 'ENISA' for ENISA CTI |
+| dateReported            | required | Date the vulnerability exploitation was reported in the format YYYY/MM/DD |
+| patchedSince            | optional | Date the vulnerability was patched in the format YYYY/MM/DD |
+| originCNW               | conditional | List of CNW team names if vulnerability exploitation is reported by one or multiple CNW members |
+| originCTI               | conditional | List of CTI team names if vulnerability exploitation is reported by one or multiple CTI teams |
+| originSupplier          | conditional | `true` (boolean) if active exploitation is reported directly by the vendor or maintainer |
 | shortDescription        | required | Short description of the vulnerability |
 | exploitationType        | required | 'Ransomware' if known to have been used by a ransomware group; 'APT' if known to have been used by an unspecific state-nexus groups; 'unknown' if the reporting party lacks confirmation that the vulnerability has been utilized by a specific entity |
 | threatActorsExploiting  | optional | List of Threat Actors known for exploiting the vulnerability |
 | cwes                    | optional | Common Weakness Enumeration (CWE) codes associated with this vulnerability. CWEs are in the format CWE-NNNN; note that the number portion can have any number of digits |
 | notes                   | optional | Additional notes related to the vulnerability |
+
+Each entry carries at least one of `originCNW`, `originCTI` or `originSupplier`.
 
 The EU KEV list is ordered by `dateReported` and new entries are added at the top of the list. By default, the list is appended only.
 The fields 'dateReported' and 'patchedSince' are dependent on the time zone of the reporting entity. When provided by a CNW member / via ENISA both fields are UTC based.
@@ -27,7 +31,14 @@ The fields 'dateReported' and 'patchedSince' are dependent on the time zone of t
 ## EU KEV Publication
 ### Public repository
 
-Public version (JSON format): [https://github.com/enisaeu/CNW/blob/main/advisories/eukev/eukev.json](https://github.com/enisaeu/CNW/edit/main/eukev/README.md)
+Public version (JSON format): [https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json](https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json)
+
+### Schema versions
+
+| Version | File | Published | Change |
+| -------- | -------- | -------- | -------- |
+| v2 | [schemas/v2/schema.json](schemas/v2/schema.json) | 2026-12-04 | `originSource` replaced by `originCNW`, `originCTI` and `originSupplier` |
+| v1 | [schemas/v1/schema.json](schemas/v1/schema.json) | 2026-08-13 | first published schema |
 
 ### EUVD Integration
 
