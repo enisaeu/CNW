@@ -1,5 +1,18 @@
 [
-    {
+  {
+    "cveID": "CVE-2026-139934",
+    "euvdID": "EUVD-2026-143799",
+    "vendorProject": "Microsoft",
+    "product": "Azure API Management (APIM)",
+    "dateReported": "2026/12/05",
+    "patchedSince": "2022/12/03",
+    "originSupplier": "true",
+    "shortDescription": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. Vendor reported exploitation.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-863"],
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+  },
+  {
     "cveID": "CVE-2022-0342",
     "euvdID": "EUVD-2022-15502",
     "vendorProject": "Zyxel",
