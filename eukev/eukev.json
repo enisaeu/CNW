@@ -1,5 +1,57 @@
 [
   {
+    "cveID": "CVE-2025-52913",
+    "euvdID": "EUVD-2025-24008",
+    "vendorProject": "Mitel",
+    "product": "NuPoint Unified Messaging (NPM) component of Mitel MiCollab",
+    "dateReported": "2026/12/02",
+    "patchedSince": "2025/06/11",
+    "originSupplier": true,
+    "shortDescription": "A path traversal vulnerability, CVE-2025-52913, in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab could allow an unauthenticated attacker to conduct a path traversal attack due to insufficient input validation",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-22"],
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0007"
+  },
+{
+    "cveID": "CVE-2026-133303",
+    "euvdID": "EUVD-2026-130376",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateReported": "2026/11/10",
+    "patchedSince": "2026/11/16",
+    "originSupplier": true,
+    "shortDescription": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-91"],
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0012"
+  },
+{
+    "cveID": "CVE-2026-133311",
+    "euvdID": "EUVD-2026-130381",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateReported": "2026/11/10",
+    "patchedSince": "2026/11/16",
+    "originSupplier": true,
+    "shortDescription": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-1390"],
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0012"
+  },
+{
+    "cveID": "CVE-2026-133323",
+    "euvdID": "EUVD-2026-130382",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "dateReported": "2026/11/10",
+    "patchedSince": "2026/11/16",
+    "originSupplier": true,
+    "shortDescription": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-78"],
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0012"
+  },
+  {
     "cveID": "CVE-2026-145693",
     "euvdID": "EUVD-2026-146968",
     "vendorProject": "Microsoft",
