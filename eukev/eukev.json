@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2024-36401",
+    "euvdID": "EUVD-2024-2280",
+    "vendorProject": "Geoserver",
+    "product": "Geoserver",
+    "dateReported": "2024/07/01",
+    "patchedSince": "2024/06/13",
+    "originSupplier": true,
+    "shortDescription": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.22.6, 2.23.6, 2.24.4, and 2.25.2, multiple OGC request parameters allow Remote Code Execution (RCE) by unauthenticated users through specially crafted input against a default GeoServer installation due to unsafely evaluating property names as XPath expressions.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-94", "CWE-95"],
+    "notes": "https://geoserver.org/vulnerability/2024/09/12/cve-2024-36401.html"
+  },
+  {
     "cveID": "CVE-2025-52913",
     "euvdID": "EUVD-2025-24008",
     "vendorProject": "Mitel",
@@ -12,7 +25,7 @@
     "cwes": ["CWE-22"],
     "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0007"
   },
-{
+  {
     "cveID": "CVE-2026-133303",
     "euvdID": "EUVD-2026-130376",
     "vendorProject": "Mitel",
@@ -25,7 +38,7 @@
     "cwes": ["CWE-91"],
     "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0012"
   },
-{
+  {
     "cveID": "CVE-2026-133311",
     "euvdID": "EUVD-2026-130381",
     "vendorProject": "Mitel",
@@ -38,7 +51,7 @@
     "cwes": ["CWE-1390"],
     "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2025-0012"
   },
-{
+  {
     "cveID": "CVE-2026-133323",
     "euvdID": "EUVD-2026-130382",
     "vendorProject": "Mitel",
