@@ -1,5 +1,19 @@
 [
-   {
+  {
+    "cveID": "CVE-2026-145693",
+    "euvdID": "EUVD-2026-146968",
+    "vendorProject": "Microsoft",
+    "product": "Microsoft Exchange Server Subscription Edition RTM",
+    "dateReported": "2026/12/08",
+    "patchedSince": "2026/12/07",
+    "originCNW": ["CSIRT-IE"],
+    "originSupplier": true,
+    "shortDescription": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-79"],
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+  },
+  {
     "cveID": "CVE-2026-139934",
     "euvdID": "EUVD-2026-143799",
     "vendorProject": "Microsoft",
