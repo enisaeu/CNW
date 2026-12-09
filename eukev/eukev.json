@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-145717",
+    "euvdID": "EUVD-2026-151540",
+    "vendorProject": "F5",
+    "product": "BIG-IP",
+    "dateReported": "2024/12/05",
+    "patchedSince": "2024/12/09",
+    "originSupplier": true,
+    "shortDescription": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-95"],
+    "notes": "https://my.f5.com/manage/s/article/K000163963"
+  },
+  {
     "cveID": "CVE-2024-36401",
     "euvdID": "EUVD-2024-2280",
     "vendorProject": "Geoserver",
