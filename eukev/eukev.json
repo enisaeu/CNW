@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-142748",
+    "euvdID": "EUVD-2026-149816",
+    "vendorProject": "Microsoft",
+    "product": "Microsoft .NET Framework",
+    "dateReported": "2026/12/09",
+    "patchedSince": "2026/12/08",
+    "originSupplier": true,
+    "shortDescription": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-94"],
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+  }, 
+  {
     "cveID": "CVE-2026-145717",
     "euvdID": "EUVD-2026-151540",
     "vendorProject": "F5",
