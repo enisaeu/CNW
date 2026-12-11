@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-141170",
+    "euvdID": "EUVD-2026-153848",
+    "vendorProject": "Magnolia International Ltd.",
+    "product": "Magnolia DX Core, Magnolia CMS Community Edition",
+    "dateReported": "2026/12/11",
+    "patchedSince": "2026/10/13",
+    "originSupplier": true,
+    "shortDescription": "Magnolia 6.4.11 has a critical security vulnerability in mail rendering fixed by Magnolia 6.4.11-sp1.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-1336"],
+    "notes": "https://docs.magnolia-cms.com/product-docs/releases/release-notes-for-magnolia-dx-core-6.4.11/"
+  },
+  {
     "cveID": "CVE-2026-105519",
     "euvdID": "EUVD-2026-153468",
     "vendorProject": "Microsoft",
