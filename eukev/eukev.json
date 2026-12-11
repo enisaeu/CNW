@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-105519",
+    "euvdID": "EUVD-2026-153468",
+    "vendorProject": "Microsoft",
+    "product": "Internet Information Services (IIS) on Windows and Windows Server",
+    "dateReported": "2026/12/10",
+    "patchedSince": "2026/12/10",
+    "originSupplier": true,
+    "shortDescription": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-41"],
+    "notes": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+  },
+  {
     "cveID": "CVE-2026-147577",
     "euvdID": "EUVD-2026-152089",
     "vendorProject": "Fortinet",
@@ -17,9 +30,11 @@
     "euvdID": "EUVD-2026-149816",
     "vendorProject": "Microsoft",
     "product": "Microsoft .NET Framework",
+    "vulnerabilityName": "NemesIIS",
     "dateReported": "2026/12/09",
     "patchedSince": "2026/12/08",
     "originSupplier": true,
+    "originCNW": ["CNW"],
     "shortDescription": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
     "exploitationType": ["unknown"],
     "cwes": ["CWE-94"],
@@ -130,8 +145,8 @@
     "exploitationType": ["unknown"],
     "cwes": ["CWE-863"],
     "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
-   },
-   {
+  },
+  {
     "cveID": "CVE-2022-0342",
     "euvdID": "EUVD-2022-15502",
     "vendorProject": "Zyxel",
