@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-123910",
+    "euvdID": "EUVD-2026-136173",
+    "vendorProject": "VMware",
+    "product": "VMware ESX",
+    "dateReported": "2026/11/24",
+    "patchedSince": "2026/11/24",
+    "originSupplier": true,
+    "shortDescription": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-787"],
+    "notes": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+  },
+  {
     "cveID": "CVE-2026-141170",
     "euvdID": "EUVD-2026-153848",
     "vendorProject": "Magnolia International Ltd.",
