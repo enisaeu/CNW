@@ -1,10 +1,10 @@
-# CSIRTs Network - Product (CVE-2026-142748)
+# CSIRTs Network - Product (CVE-2026-142748, CVE-2026-105519)
 |   |   |
 |---|---|
 | **Date** | 16-12-2026 |
 | **Number** | CNW-2026-07 | 
 | **Keywords** | Microsoft IIS, NemesIIS | 
-| **CVE** | [CVE-2026-142748]([URL to main advisory related to event](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)) | 
+| **CVE** | [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748), [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) | 
 | **Details** | Short description of confirmed details related to the event |
 | **Mitigation** | For additional details please refer to the specific CNW member advisories referenced below. |
 
@@ -12,17 +12,17 @@
 
 | Country | Organisation | Language | Warning |
 | :-----: | :----------: | :------: | :------ | 
-| AT | CERT-AT | DE | [ttps://cert.at/de/meldungen/warnungen/](https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis) |
-| BG | CERT.bg | BG | [Warnings](https://www.govcert.bg/en/category/warnings/) |
-| BE | CERT.be | EN | [CERT.be Advisories](https://cert.be/en/advisories-0) |
+| AT | CERT-AT | DE | [Weitere kritische Sicherheitslücke in Microsoft Internet Information Services (IIS) aktiv ausgenutzt](https://www.cert.at/de/warnungen/2026/12/weitere-kritische-sicherheitslucke-in-microsoft-internet-information-services-iis-aktiv-ausgenutzt-updates-verfugbar), [Kritische Sicherheitslücke in Microsoft IIS/ASP.NET (NemesIIS) aktiv ausgenutzt](https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis) |
+| BG | CERT.bg | BG | [https://www.govcert.bg/en/category/warnings/](https://www.govcert.bg/en/warnings/%d0%bd%d0%be%d0%b2%d0%b0-%d1%83%d1%8f%d0%b7%d0%b2%d0%b8%d0%bc%d0%be%d1%81%d1%82-%d0%b2-microsoft-iis-%d0%b7%d0%b0%d1%81%d1%8f%d0%b3%d0%b0%d1%89%d0%b0-%d0%ba%d0%be%d0%bd%d1%84%d0%b8%d0%b3%d1%83%d1%80/) |
+| BE | CERT.be | EN | [https://cert.be/en/advisories-0](https://ccb.belgium.be/advisories/warning-critical-vulnerabilities-microsoft-iis-aspnet-and-httpsys-patch-immediately) |
 | CY | CSIRT-CY | EN | [CSIRT-CY Advisories](https://csirt.cy/cve/) |
 | CZ | CSIRT.CZ | CS | [Aktuálně z bezpečnosti](https://csirt.cz/cs/kyberbezpecnost/aktualne-z-bezpecnosti/) |
-| CZ | GovCERT.CZ | CS | [Upozornění a hrozby](https://portal.nukib.gov.cz/informacni-servis/aktualne?categories=Upozornění+a+hrozby) |
-| DE | BSI | DE | [Cyber-Sicherheitswarnungen](https://www.bsi.bund.de/SiteGlobals/Forms/Suche/BSI/Sicherheitswarnungen/Sicherheitswarnungen_Formular.html) |
-| DK | CFCS | DA | [Trusselsvurderinger](https://www.cfcs.dk/da/cybertruslen/trusselsvurderinger/) |
-| EE | CERT-EE | EE | [Turvanõrkuste ülevaated](https://www.ria.ee/kuberturvalisus/kuberruumi-analuus-ja-ennetus/turvanorkused) |
-| ES | CCN-CERT | ES | [Alertas CCN-CERT](https://www.ccn-cert.cni.es/es/seguridad-al-dia/alertas-ccn-cert?format=html) |
-| ES | INCIBE-CERT | ES | [Avisos de seguridad](https://www.incibe-cert.es/alerta-temprana/avisos-seguridad) |
+| CZ | GovCERT.CZ | CS | [Upozornění na "NemesIIS", aktivně zneužívanou zranitelnost v ASP.NET](https://portal.nukib.gov.cz/informacni-servis/aktualne/6b1ab7f2b88084f3d30bc993)|
+| DE | BSI | DE | [Microsoft Internet Information Services (IIS) - Neue Schwachstelle wird aktiv ausgenutzt](https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315732-1032.pdf) |
+| DK | CFCS | DA | [Ny kritisk sårbarhed i Microsoft IIS – opdater igen hurtigst muligt](https://samsik.dk/artikler/2026/12/ny-kritisk-saarbarhed-i-microsoft-iis-opdater-igen-hurtigst-muligt/) |
+| EE | CERT-EE | EE | [Microsoft parandas IIS-i veebiservereid mõjutavad tõsised ja kriitilised turvanõrkused](https://www.ria.ee/blogi/microsoft-parandas-iis-i-veebiservereid-mojutavad-tosised-ja-kriitilised-turvanorkused) |
+| ES | CCN-CERT | ES | [Explotación activa de vulnerabilidad en Microsoft .NET Framework (ASP.NET)](https://www.ccn-cert.cni.es/es/seguridad-al-dia/alertas-ccn-cert/13222-ccn-cert-al-12-26-explotacion-activa-de-vulnerabilidad-en-microsoft-net-framework-asp-net.html) |
+| ES | INCIBE-CERT | ES | [Boletín de seguridad de Microsoft de diciembre de 2026](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-microsoft-0), [Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) |
 | EUI | CERT-EU | EN | [CERT-EU Security Advisories](https://cert.europa.eu/cert/newsletter/en/latest_SecurityBulletins_.html) |
 | FI | NCSC-FI | FI | [Haavoittuvuudet](https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet) |
 | FR | CERT-FR | FR | [Alerte de sécurité](https://www.cert.ssi.gouv.fr/alerte/) |
