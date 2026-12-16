@@ -5,7 +5,7 @@
 | **Number** | CNW-2026-08 | 
 | **Keywords** | AI-driven attacks, Artex | 
 | **CVE** | Various | 
-| **Details** | AI frameworks are being used to run intrusions largely on their own, from reconnaissance to data theft, at machine speed and at scale. |
+| **Details** | AI frameworks are more and more being used to run intrusions largely on their own, from reconnaissance to data theft, at machine speed and at scale. |
 | **Mitigation** | For additional details please refer to the specific CNW member warnings referenced below. |
 
 ## List of CSIRTs Network member alerts
