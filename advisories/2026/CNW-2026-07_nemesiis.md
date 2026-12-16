@@ -5,7 +5,7 @@
 | **Number** | CNW-2026-07 | 
 | **Keywords** | Microsoft, ASP.NET, NemesIIS, iis2bleed | 
 | **CVE** | [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748), [CVE-2026-145705](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705), [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) | 
-| **Details** | A critical remote code execution vulnerability in ASP.NET on .NET Framework exploited |
+| **Details** | A critical remote code execution vulnerability in ASP.NET on .NET Framework (CVE-2026-142748), Out-of-bounds read in Windows HTTP.sys (CVE-2026-145705), Improper resolution of path equivalence in Microsoft IIS (CVE-2026-105519) |
 | **Mitigation** | For additional details please refer to the specific CNW member advisories referenced below. |
 
 ## List of CSIRTs Network member alerts
