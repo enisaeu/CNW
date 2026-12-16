@@ -2,6 +2,7 @@ Vulnerabilities added to this list are of significant interest to CSIRTs taking 
 
 | Number | Date | ID | Title |
 |:---|:---|:---|:---|
+| [CNW-2026-07](2026/CNW-2026-07_nemesiis.md) | 16-12-2026 | CVE-2026-142748 | NemesIIS |
 | [CNW-2026-06](2026/CNW-2026-06_java4shell.md) | 18-11-2026 | CVE-2026-114938 | Java4Shell |
 | [CNW-2026-05](2026/CNW-2026-05_retail-incidents.md) | 03-11-2026 | - | Cyber attacks on cooling installations in Europe |
 | [CNW-2026-04](2026/CNW-2026-04_php.md) | 21-10-2026 | CVE-2026-109618, CVE-2026-109619  | php2shell |
