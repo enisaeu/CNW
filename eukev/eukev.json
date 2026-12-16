@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-107105",
+    "euvdID": "EUVD-2026-155651",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "dateReported": "2026/12/16",
+    "patchedSince": "2026/12/14",
+    "originCNW": ["CERT-Bulgaria"],
+    "shortDescription": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-288"],
+    "notes": "https://euvd.enisa.europa.eu/vulnerability/CVE-2026-107105"
+  },
+  {
     "cveID": "CVE-2026-123910",
     "euvdID": "EUVD-2026-136173",
     "vendorProject": "VMware",
