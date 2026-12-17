@@ -1,5 +1,18 @@
 [
   {
+  "cveID": "CVE-2026-145705",
+  "euvdID": "EUVD-2026-148868",
+  "vendorProject": "Microsoft",
+  "product": "Windows Server 2025",
+  "dateReported": "2026/12/17",
+  "patchedSince": "2026/12/08",
+  "originSupplier": true,
+  "shortDescription": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+  "exploitationType": ["unknown"],
+  "cwes": ["CWE-125"],
+  "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+},
+  {
     "cveID": "CVE-2026-13403",
     "euvdID": "EUVD-2026-155649",
     "vendorProject": "Trellix",
