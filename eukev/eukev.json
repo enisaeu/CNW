@@ -1,5 +1,31 @@
 [
   {
+    "cveID": "CVE-2026-13403",
+    "euvdID": "EUVD-2026-155649",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "dateReported": "2026/12/16",
+    "patchedSince": "2026/12/14",
+    "originCNW": ["CERT-Bulgaria"],
+    "shortDescription": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-918"],
+    "notes": "https://euvd.enisa.europa.eu/vulnerability/CVE-2026-13403"
+  },
+  {
+    "cveID": "CVE-2026-107101",
+    "euvdID": "EUVD-2026-155652",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "dateReported": "2026/12/16",
+    "patchedSince": "2026/12/14",
+    "originCNW": ["CERT-Bulgaria"],
+    "shortDescription": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-290"],
+    "notes": "https://euvd.enisa.europa.eu/vulnerability/CVE-2026-107101"
+  },
+  {
     "cveID": "CVE-2026-54196",
     "euvdID": "EUVD-2026-37637",
     "vendorProject": "Jetmonsters",
