@@ -1,5 +1,31 @@
 [
   {
+  "cveID": "CVE-2026-85978",
+  "euvdID": "EUVD-2026-74794",
+  "vendorProject": "Perforce",
+  "product": "Akana",
+  "dateReported": "2026/12/10",
+  "patchedSince": "2026/09/08",
+  "originSupplier": true,
+  "shortDescription": "An unauthenticated remote code execution vulnerability exists in the Policy Manager console of Akana API Platform. A path normalization discrepancy between the authentication filter and the servlet dispatcher allows a crafted request to bypass authentication and reach an endpoint that evaluates attacker-supplied script code without sandboxing, resulting in arbitrary code execution. Exploitation requires no authentication or user interaction.",
+  "exploitationType": ["unknown"],
+  "cwes": ["CWE-94","CWE-41","CWE-863"],
+  "notes": "https://portal.perforce.com/s/cve/a91Qi000003CcxRIAS/unauthenticated-remote-code-execution-in-akana-policy-manager-console"
+  },
+  {
+  "cveID": "CVE-2026-145705",
+  "euvdID": "EUVD-2026-148868",
+  "vendorProject": "Microsoft",
+  "product": "Windows Server 2025/2022/2019, Windows 11, Windows 10",
+  "dateReported": "2026/12/17",
+  "patchedSince": "2026/12/08",
+  "originSupplier": true,
+  "shortDescription": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+  "exploitationType": ["unknown"],
+  "cwes": ["CWE-125"],
+  "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+  },
+  {
     "cveID": "CVE-2026-13403",
     "euvdID": "EUVD-2026-155649",
     "vendorProject": "Trellix",
