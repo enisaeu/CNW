@@ -28,7 +28,7 @@
 | FR | CERT-FR | FR | [Multiples vulnérabilités dans Microsoft .NET et Windows IIS](https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/) |
 | GR | GR-CSIRT | EN | [Vulnerability Archive](https://csirt.cd.mil.gr/category/vulnerabilities/) |
 | HR | CERT.hr | HR | [Kritična ranjivost u Microsoftovu ASP.NET-u](https://cert.hr/novosti/kriticna-ranjivost-u-microsoftovu-asp-net-u-cvss-98/) |
-| HR | CERT ZSIS | HR | [Security announcements](https://www.zsis.hr/default.aspx?id=12) |
+| HR | NCSC-HR | HR | [Security announcements](https://www.zsis.hr/default.aspx?id=12) |
 | HU | NCSC-HU | HU | [Riasztás a Microsoft IIS kritikus sérülékenységéről](https://nki.gov.hu/figyelmeztetesek/riasztas/riasztas-a-microsoft-iis-kritikus-serulekenysegerol/) |
 | IE | NCSC-IE | EN | [Critical Vulnerability Microsoft .NET (CVE-2026-142748-Updated)](https://www.ncsc.gov.ie/pdfs/2612100340_CVE-2026-142748.pdf) |
 | IT | CERT Italia | IT | [NemesIIS: Rilevato sfruttamento della vulnerabilità in Microsoft .NET Framework ](https://www.acn.gov.it/portale/w/nemesiis-rilevato-sfruttamento-della-vulnerabilita-in-microsoft-.net-framework) |
