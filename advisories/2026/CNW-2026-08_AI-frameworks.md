@@ -28,7 +28,7 @@
 | FR | CERT-FR | FR | [Alerte de sécurité](https://www.cert.ssi.gouv.fr/alerte/) |
 | GR | GR-CSIRT | EN | [Vulnerability Archive](https://csirt.cd.mil.gr/category/vulnerabilities/) |
 | HR | CERT.hr | HR | [cert cve](https://cve.cert.hr/) |
-| HR | CERT NCSC | HR | [Security announcements](https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui) |
+| HR | NCSC-HR | HR | [Objavljene Preporuke za smanjivanje rizika od kibernetičkih napada provedenih korištenjem agentske UI](https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui) |
 | HU | NCSC-HU | HU | [Sérülékenységek](https://nki.gov.hu/figyelmeztetesek/cve-serulekenysegek/) |
 | IE | NCSC-IE | EN | [**AI-driven frameworks accelerate and amplify digital attacks**](https://www.ncsc.nl/en/artificial-intelligence-ai/ai-driven-frameworks-accelerate-and-amplify-digital-attacks) |
 | IT | CERT Italia | IT | [**Impiego di agenti di IA in campagne di compromissione automatizzate**](https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate) |
