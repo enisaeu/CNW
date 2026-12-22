@@ -28,7 +28,7 @@
 | FR | CERT-FR | FR | [[MàJ] Vulnérabilité dans Cisco Catalyst SD-WAN](https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-002/) |
 | GR | GR-CSIRT | EN | [Vulnerability Archive](https://csirt.cd.mil.gr/category/vulnerabilities/) |
 | HR | CERT.hr | HR | [CVE-2026-20127](https://cve.cert.hr/cve/CVE-2026-20127) |
-| HR | CERT ZSIS | HR | [Security announcements](https://www.zsis.hr/default.aspx?id=12) |
+| HR | NCSC-HR | HR | [Security announcements](https://www.zsis.hr/default.aspx?id=12) |
 | HU | NCSC-HU | HU | [Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass sérülékenység](https://nki.gov.hu/figyelmeztetesek/cve-serulekenysegek/cve-2026-20127/) |
 | IE | NCSC-IE | EN | [Alerts & Advisories](https://www.ncsc.gov.ie/news/) |
 | IT | CERT Italia | IT | [Rilevato sfruttamento di vulnerabilità in prodotti Cisco](https://www.acn.gov.it/portale/w/rilevato-sfruttamento-di-vulnerabilita-in-prodotti-cisco) |
