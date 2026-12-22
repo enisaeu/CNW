@@ -28,7 +28,7 @@
 | FR | CERT-FR | FR | https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-011 |
 | GR | GR-CSIRT | EN |  |
 | HR | CERT.hr | HR |  |
-| HR | CERT ZSIS | HR |   |
+| HR | NCSC-HR | HR |   |
 | HU | NCSC-HU | HU | https://nki.gov.hu/figyelmeztetesek/riasztas/riasztas-a-netscaler-adc-es-netscaler-gateway-termekeket-erinto-serulekenysegekrol/ |
 | IE | NCSC-IE | EN | https://www.ncsc.gov.ie/pdfs/2609270214_Multiple_Citrix_Vulns.pdf |
 | IT | CERT Italia | IT | https://csirt.regione.toscana.it/vulnerabilita-in-prodotti-citrix-netscaler-al01-260927-csirt-ita |
