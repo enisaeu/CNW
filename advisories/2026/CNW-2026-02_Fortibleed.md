@@ -28,7 +28,7 @@
 | FR | CERT-FR | FR | |
 | GR | GR-CSIRT | EN |  |
 | HR | CERT.hr | HR |  |
-| HR | CERT ZSIS | HR |   |
+| HR | NCSC-HR | HR |   |
 | HU | NCSC-HU | HU |  |
 | IE | NCSC-IE | EN | https://www.ncsc.gov.ie/pdfs/Fortinet-Fortibleed-180626.pdf |
 | IT | CERT Italia | IT |  |
