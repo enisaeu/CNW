@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-145459",
+    "euvdID": "EUVD-2026-163445",
+    "vendorProject": "Apple",
+    "product": "iOS and iPadOS",
+    "dateReported": "2026/12/22",
+    "patchedSince": "2026/12/21",
+    "originSupplier": true,
+    "shortDescription": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-89"],
+    "notes": "https://support.apple.com/en-us/150281"
+  },
+  {
     "cveID": "CVE-2026-146888",
     "euvdID": "EUVD-2026-161170",
     "vendorProject": "Mitel",
