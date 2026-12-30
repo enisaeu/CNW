@@ -1,5 +1,18 @@
 [
   {
+    "cveID": "CVE-2026-145930",
+    "euvdID": "EUVD-2026-158386",
+    "vendorProject": "Linux",
+    "product": "Linux",
+    "vulnerabilityName": "DirtyWrap",
+    "dateReported": "2026/12/30",
+    "patchedSince": "2026/12/14",
+    "originCNW": ["CERT.PL"],
+    "shortDescription": "An out-of-bounds write in the Linux kernel’s TLS implementation allows an unprivileged local user to modify the cached contents of files they can read but lack permission to write.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-787"]
+  },
+  {
     "cveID": "CVE-2026-145722",
     "euvdID": "EUVD-2026-168757",
     "vendorProject": "Systancia",
