@@ -1,5 +1,43 @@
 [
   {
+    "cveID": "CVE-2026-149359",
+    "euvdID": "EUVD-2026-161267",
+    "vendorProject": "UBIKA SAS",
+    "product": "WAAP Gateway and UBIKA Cloud Protector",
+    "dateReported": "2026/12/23",
+    "originSupplier": true,
+    "shortDescription": "The request decoder fails to decode SQL hexadecimal literals before inspection, allowing unauthenticated attackers to bypass security rules and send malicious requests to protected applications.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-184"],
+    "notes": "For patch and workaround: https://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html"
+  },
+  {
+    "cveID": "CVE-2026-13312",
+    "euvdID": "EUVD-2026-120808",
+    "vendorProject": "Axis Communications AB",
+    "product": "AXIS Camera Station 5 and AXIS Camera Station Pro",
+    "dateReported": "2026/12/23",
+    "patchedSince": "2026/11/27",
+    "originSupplier": true,
+    "shortDescription": "Improper validation of input types in AXIS Camera Station 5 and AXIS Camera Station Pro could allow an attacker to compromise the system.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-1287"],
+    "notes": "https://www.axis.com/dam/public/permalink/289342/cve-2026-13312pdf-en-US_289342.pdf"
+  },
+  {
+    "cveID": "CVE-2026-133146",
+    "euvdID": "EUVD-2026-160005",
+    "vendorProject": "Ping Identity",
+    "product": "PingAM",
+    "dateReported": "2026/12/23",
+    "patchedSince": "2026/12/17",
+    "originSupplier": true,
+    "shortDescription": "In unhardened self-hosted PingAM deployments, including ForgeOps, an attacker can gain temporary elevated privileges by registering a username that conflicts with a reserved identity when self-service registration is exposed in the top-level realm.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-184"],
+    "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+  },
+  {
     "cveID": "CVE-2026-145930",
     "euvdID": "EUVD-2026-158386",
     "vendorProject": "Linux",
