@@ -1,5 +1,44 @@
 [
   {
+    "cveID": "CVE-2026-149358",
+    "euvdID": "EUVD-2026-172500",
+    "vendorProject": "CAREL Industries S.p.A.",
+    "product": "boss, boss one, boss micro and boss mini",
+    "dateReported": "2027/01/01",
+    "patchedSince": "2026/05/26",
+    "originSupplier": true,
+    "shortDescription": "A built-in privileged service account on CAREL boss supervisors uses predictable credentials. A remote attacker with access to the web management interface can gain administrative privileges and change system settings, schedules and alarms.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-1391"],
+    "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+  },
+  {
+    "cveID": "CVE-2026-61550",
+    "euvdID": "EUVD-2026-83208",
+    "vendorProject": "Icinga",
+    "product": "Icinga 2",
+    "dateReported": "2027/01/01",
+    "patchedSince": "2026/06/29",
+    "originSupplier": true,
+    "shortDescription": "Icinga 2 does not verify that certificate updates come from an authorized endpoint. An unauthenticated attacker can replace the node and trusted CA certificates, impersonate a trusted node and take control of the affected node.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-862"],
+    "notes": "https://icinga.com/blog/icinga2-security-release-v2-16-2"
+  },
+  {
+    "cveID": "CVE-2026-87756",
+    "euvdID": "EUVD-2026-121216",
+    "vendorProject": "Apache Software Foundation",
+    "product": "Apache TomEE",
+    "dateReported": "2027/01/01",
+    "patchedSince": "2026/11/10",
+    "originSupplier": true,
+    "shortDescription": "In the default profile, Apache TomEE skips administrative role checks for remote deployment and configuration. When system applications and a remote EJB endpoint are enabled, an unauthenticated attacker who can reach that endpoint can deploy applications and execute code.",
+    "exploitationType": ["unknown"],
+    "cwes": ["CWE-306"],
+    "notes": "https://lists.apache.org/thread/4748mnztpzyfcy840z143ttgj92yl84r"
+  },
+  {
     "cveID": "CVE-2026-149359",
     "euvdID": "EUVD-2026-161267",
     "vendorProject": "UBIKA SAS",
